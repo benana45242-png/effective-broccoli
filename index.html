@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Drama Club Home Page</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="css/styles.min.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="A homepage for the drama club website. It mainly serves as a greeting, with links and basic information for users">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Condiment&family=Fleur+De+Leah&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+</head>
+<!--
+Members: Ella Bennett
+File Name: index.html
+Date: 10/2/2026
+-->
+
+<body>
+	  <a href="#main-content" class="skip-link">Skip to main content</a>
+	<header>
+		<h1 class="bigscreen" id="animate-title">Drama club!</h1>
+	</header>
+	<div class="columns">
+		<nav class="sidebar-nav">
+			<button class="hamburger" id="hamburgerBtn" onclick="togglemenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+			<ul id="navlinks">
+				<li><a href="index.html">Home page</a> </li>
+				<hr>
+				<li> <a href="schedule.html">Schedule</a> </li>
+				<hr>
+				<li> <a href="photos.html">Photos</a> </li>
+				<hr>
+				<li> <a href="faqs.html">About/Common questions</a> </li> 
+				<hr>
+				<li> <a href="contact.html">Contact</a> </li>
+			</ul>
+		</nav>
+	
+		<!-- The main shows readers with a screen reader how to jump to the main content, and should contain everything basic covered in the website, and the main content-->
+	
+		<main id="main-content">
+			<article id="welcome">
+				<img src="images/logodrama.jpg" alt="a cheerful red theater mask, and a sad yellow theater mask. There is a curl of black ribbon behind them." class="round">
+				<p>Welcome to Drama Club!</p>
+				<hr>
+				<p>We currently meet on Wednesdays at the Black Box Theatre, from 1:30 PM to 2:30 PM.</p>
+				<p>We will start with a short intro game, before moving on to a longer game to spend the majority of the club time on. Traditionally, the intro game will last 15 minutes, and the main game will last 45 minutes.</p>
+				<hr>
+				<p>We look forward to giving students a way to express their creativity!</p>
+			</article>
+			<aside>
+				<audio controls loop>
+					<source src="media/theatremusic.mp3" type="audio/mp3">
+					<source src="media/theatremusic.ogg" type="audio/ogg">
+					<p>Your browser does not support audio</p>
+				</audio>
+			</aside>
+		</main>
+	</div>
+	
+	<footer class="bigscreen">
+		<p><a href="mailto:anabellajoy09@gmail.com">Contact us!</a></p>
+		<p><a href="https://www.edmonds.edu/">Edmonds College</a></p>
+		<div class="thumbnail-container">
+			<p>
+				<a href="https://instagram.com" target="_blank"><img src="images/instagram.png" class="thumbnail" alt="Instagram"></img></a>
+				<a href="https://tiktok.com" target="_blank"><img src="images/tiktok.png" class="thumbnail" alt="TikTok"></img></a>
+			</p>
+		</div>
+	</footer>
+	<script src="script.js"></script>
+</body>
+
+</html>

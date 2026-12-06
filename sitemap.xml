@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org">
+
+  <!-- Home Page -->
+  <url>
+    <loc>https://exampledomain.com</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Contact Page -->
+  <url>
+    <loc>https://exampledomain.com</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- FAQs Page -->
+  <url>
+    <loc>https://exampledomain.com</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Schedule Page -->
+  <url>
+    <loc>https://exampledomain.com</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Photos Page -->
+  <url>
+    <loc>https://exampledomain.com</loc>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>

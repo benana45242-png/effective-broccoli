@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Drama Club FAQ page</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="css/styles.min.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Frequently asked questions we receive.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Condiment&family=Fleur+De+Leah&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+</head>
+<!--
+Members: Ella Bennett
+File Name: faqs.html
+Date: 10/11/2026
+-->
+
+<body>
+	  <a href="#main-content" class="skip-link">Skip to main content</a>
+	<header>
+		<h1 class="bigscreen" id="animate-title">Drama club!</h1>
+	</header>
+	
+	<div class="columns">
+		<nav>
+			<button class="hamburger" id="hamburgerBtn" onclick="togglemenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+			<ul id="navlinks">
+				<li><a href="index.html">Home page</a> </li>
+				<hr>
+				<li> <a href="schedule.html">Schedule</a> </li>
+				<hr>
+				<li> <a href="photos.html">Photos</a> </li>
+				<hr>
+				<li> <a href="faqs.html">About/Common questions</a> </li> 
+				<hr>
+				<li> <a href="contact.html">Contact</a> </li>
+			</ul>
+		</nav>
+	
+	
+		<main id="main-content">
+			<article id="faqs">
+				<h2>Frequently asked questions</h2>
+				<p class="bigscreen">A list of some of the more frequently asked questions we get.</p>
+				<img class="bigscreen" src="images/linebreak.png" alt="A decorative linebreak,which is a red ribbon with small yellow lights on it.">
+				<dl>
+					<dt onclick="toggleAnswer(this)">When do you meet?</dt>
+					<dd>We meet from 1:30 to 2:30 PM on Wednesdays</dd>
+					<hr>
+					<dt onclick="toggleAnswer(this)">What do you do during club meetings?</dt>
+					<dd>We play various games, do some improv, and discuss acting theory.</dd>
+					<hr>
+					<dt onclick="toggleAnswer(this)">What do I do if I have questions?</dt>
+					<dd>Go to the <a href="contact.html">contact</a> tab, and send us a message!</dd>
+					<hr>
+					<dt onclick="toggleAnswer(this)">Where does the club meet?</dt>
+					<dd>We meet in the <a href="https://www.edmonds.edu/campus-life/black-box-theater/" target="_blank">Black Box Theatre</a>.</dd>
+					<hr>
+					<dt onclick="toggleAnswer(this)">Is there any way I can help the club?</dt>
+					<dd>Yes! We need two people in the concessions stand for it to open, and it is our main source of income. Please contact us to find out when you would be needed!</dd>
+				</dl>
+			</article>
+		</main>
+	</div>
+	
+	<footer class="bigscreen">
+		<p><a href="mailto:anabellajoy09@gmail.com">Contact us!</a></p>
+		<p><a href="https://www.edmonds.edu/">Edmonds College</a></p>
+		<div class="thumbnail-container">
+			<p>
+				<a href="https://instagram.com" target="_blank"><img src="images/instagram.png" class="thumbnail" alt="Instagram"></img></a>
+				<a href="https://tiktok.com" target="_blank"><img src="images/tiktok.png" class="thumbnail" alt="TikTok"></img></a>
+			</p>
+		</div>
+	</footer>
+	<script src="script.js"></script>
+</body>
+
+</html>

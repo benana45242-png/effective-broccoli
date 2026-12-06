@@ -1,0 +1,441 @@
+/*
+Name: Anabella Bennett
+Date: 10/18/2026
+File Name: styles.css
+*/
+
+/*
+CSS resets ensure the website presents in a similar way on different webpages, to prevent website presets from messing with the presentation of the HTML and CSS.
+*/
+
+html, body, div, h1, h2, h3, h4, h5, h6, p, a, img, dl, dt, dd, ol, ul, li, footer, header, nav, article, aside, figure, section, figcaption, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+
+/* basic rules */
+
+body {
+	 background-color: #B30022;
+}
+
+.tinyscreen {
+  display: none; 
+}
+
+a {
+	text-decoration: none;
+}
+
+img, video {
+	max-width: 100%;
+	display: block;
+}
+
+/*
+Navigation
+*/
+
+nav {
+	background-color: #B30022;
+	position: fixed;
+	font-size: clamp(13pt, 1.9vw, 30pt);
+	display: block;
+	width: 20%;
+	height: 100% !important;
+    box-sizing: border-box !important;
+}
+
+nav a:link {
+	color:#000000;
+}
+
+nav a:visited {
+	color: #000000;
+}
+
+nav ul {
+	text-decoration: none;
+}
+
+nav hr {
+  border: none;
+  height: 5px;
+  background-color: #4A040F;
+}
+
+nav li {
+	margin-bottom: 1em;
+}
+
+#hamburgerBtn {
+    background: transparent; 
+    border: none;           
+}
+
+.bar {
+    display: block;         
+    width: 25px;       
+    height: 3px;         
+    background-color: black; 
+    margin: 4px 0;     
+}
+
+/*
+main
+*/
+
+main {
+	background-image: linear-gradient(35deg, #FFFFFF, #E7BC23);
+	font-size: 25pt;
+	float: right;
+	width: 80%;
+	display: block;
+    height: 100% !important;
+    box-sizing: border-box !important;
+}
+
+section {
+	color: #4A040F;
+}
+
+main p {
+font-family: 'Comic Sans', 'Courier new', 'Times New Roman', Arial;
+color: #4A040F;
+font-size: 25pt;
+margin-left: 1rem;
+}
+
+#welcome {
+color: #4A0404;
+} 
+
+.friendly {
+font-style: italic;
+}
+
+.photo-card {
+    display: inline-block;
+    width: 100%;
+    max-width: 280px;
+    vertical-align: top;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.photo-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+main hr {
+	color: #4A0404;
+}
+
+dt:nth-of-type(odd) {
+  color: #a31b0b;
+}
+
+dt:nth-of-type(even) {
+	color: #520000;
+}
+
+dd:nth-of-type(odd) {
+  color: #a31b0b;
+}
+
+dd:nth-of-type(even) {
+	color: #520000;
+}
+
+dt, dd, h2 {
+	margin-left: 1rem;
+}
+
+main li {
+	margin-left: 1rem;
+}
+
+ul {
+	list-style-type: none;
+}
+
+/*Style rules for table */
+table {
+	background-color: #FFFFC5; 
+	border-spacing: 0;
+	width: 100%;
+}
+thead {
+	border: 15px solid #a31b0b;
+
+}
+td {
+	border: 10px solid #520000;
+	padding: 12px;
+}
+
+tfoot td[colspan="8"] {
+  border: 10px solid #520000 !important; 
+  outline: 10px solid #520000 !important;    
+}
+
+/*Style rules for form */
+form {
+  display: grid;
+  grid-template-columns: 1fr; 
+  gap: 0.5rem;               
+  padding: 20px;
+}
+
+form label {
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  color: #4A040F;
+  margin-top: 1rem;          
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  max-width: 500px;           
+  padding: 10px;
+  border: 2px solid #520000;   
+  box-sizing: border-box;
+}
+
+form button {
+  width: fit-content;        
+  padding: 12px 25px;
+  margin-top: 1.5rem;        
+  background-color: #a31b0b;  
+  color: #FFC000;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+form input[type="checkbox"] {
+   width: auto;
+  justify-self: start;
+  margin-top: -0.5rem;
+  transform: scale(1.5); 
+}
+/*
+header
+*/
+
+header {
+	background-color:#58111D;
+	height: 10%;
+}
+
+header h1 {
+	color: #FFC000 ;
+	font-weight: bold;
+	font-family: Condiment, Arial;
+	text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.85);
+}
+
+/*
+footer
+*/
+
+footer {
+	background-color: #58111D;
+	font-size: 20pt;
+	color: #FFC000;
+	height: 20%;
+	bottom: 0;
+	left: 0;
+	grid-column: span 2;
+    clear: both !important;
+    position: relative !important;
+    width: 100% !important;
+    margin-top: auto !important;
+}
+
+footer a:visited {
+	color:#E7BC23;
+}
+
+footer a:link {
+	color: #FFC000;
+}
+
+footer p {
+	font-family: "Fleur De Leah", Arial;
+}
+
+.thumbnail {
+	width: 36px;
+	height: 36px;
+	display: inline-block !important;
+}
+.thumbnail-container {
+  text-align: center;
+}
+
+/* Rules for various specific topics */
+.round {
+	border-radius: 75px;
+}
+/* Rules to create column display */
+.columns {
+	display: grid !important;
+    grid-template-columns: 200px 1fr !important;
+    gap: 0px;
+	min-height: 100vh !important; 
+}
+nav {
+    width: 200px; 
+    position: static !important; 	
+}
+
+main { 
+	position: static !important;
+    width: auto !important; 	
+}
+/* Minor rule changes for different screen sizes */
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+  .bigscreen {
+    display: none;
+  }
+  .tinyscreen {
+	  display: block !important;
+  }
+nav {
+    position: relative !important;
+    float: none !important;        
+    width: 100% !important;       
+    height: auto !important;    
+    display: block !important;   
+	background-color: #B30022 !important;
+    height: auto !important;
+}
+  .columns {
+      display: block !important;       
+      min-height: auto !important;   
+  }
+
+}
+
+/* Print */
+@media print {
+  .bigscreen {
+    display: none;
+  }
+  body {
+	  background: #FFFFFF;
+	  color: #000000;
+  }
+  img { 
+  display: none;
+  }
+  nav {
+	  display: none;
+  }
+  table {
+	  display: block;
+  }
+}
+/* desktop */
+@media screen and (min-width: 1024px) {
+  .bigscreen {
+    display: block;
+  }
+  .hamburger {
+    display: none; 
+}
+  footer a:hover {
+	  color: #FFC000;
+  }
+  .tinyscreen {
+	  display: none !important;
+  }
+}
+/* Large Desktop */
+@media screen and (min-width: 1440px) {
+  .bigscreen {
+    display: block;
+  }
+  .hamburger {
+    display: none; 
+}
+  .tinyscreen {
+	  display: none !important;
+  }
+  body {
+	  font-size: 30pt;
+  }
+}
+#hamburgerBtn {
+    display: block; 
+    margin: 10px;
+}
+
+#navlinks {
+    display: none;
+}
+
+#navlinks.show {
+    display: block;
+}
+@media screen and (min-width: 768px) {
+  
+    #hamburgerBtn {
+        display: none;
+    }
+
+    #navlinks {
+        display: block !important;
+    }
+}
+
+/* Style rules for animation */
+@keyframes titleAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#animate-title {
+  animation: titleAnimation 1.2s ease-out forwards;
+}
+/* Style rules for dropdown menu Q&A */
+dd {
+    display: none;
+}
+dd.open {
+    display: block;
+}
+
+
+/* Style rules for skipping to the main content */
+.skip-link {
+  position: fixed !important;
+  top: -100px; 
+  left: 15px;
+  background-color: #000000;
+  color: #ffffff;           
+  padding: 10px 20px;
+  z-index: 9999;        
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+}
+
+.skip-link:focus {
+  top: 15px; 
+}

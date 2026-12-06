@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Drama Club photos page</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="css/styles.min.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Some photos and videos from Drama Club events!">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Condiment&family=Fleur+De+Leah&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+</head>
+<!--
+Members: Ella Bennett
+File Name: photos.html
+Date: 11/08/2026
+-->
+
+<body>
+	<a href="#main-content" class="skip-link">Skip to main content</a>
+	<header>
+		<h1 class="bigscreen" id="animate-title">Drama club!</h1>
+	</header>
+	
+	<div class="columns">
+		<nav>
+			<button class="hamburger" id="hamburgerBtn" onclick="togglemenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+			<ul id="navlinks">
+				<li><a href="index.html">Home page</a> </li>
+				<hr>
+				<li> <a href="schedule.html">Schedule</a> </li>
+				<hr>
+				<li> <a href="photos.html">Photos</a> </li>
+				<hr>
+				<li> <a href="faqs.html">About/Common questions</a> </li> 
+				<hr>
+				<li> <a href="contact.html">Contact</a> </li>
+			</ul>
+		</nav>
+	
+		<!--
+		The images used are sample images. They are used since we do not currently have photos, to demonstrate what it will look like filled.
+		A similar statement can be made about the videos.
+		-->
+	
+		<main id="main-content">
+			<article>
+				<section>
+				<h1>Some photos from recent Drama Club events</h1>
+				<p>If you are in a photo, and would like it to be removed, please inform us.</p>
+				</section>
+				<section>
+					<figure>
+						<img class="photo-card" src="images/sample-image-stage.jpg" alt="Drama club rehearsal">
+						<figcaption>Winter 2025 Stage Rehearsals</figcaption>
+					</figure>
+					<figure>
+						<img class="photo-card" src="images/sample-image-backstage.jpg" alt="actors congratulating each other">
+						<figcaption>Backstage preparation</figcaption>
+					</figure>
+				</section>
+				<div>
+					<video controls poster="images/sample-image-stage.jpg">
+						<source src="media/video.mp4">
+						<source src="media/video.webm">
+						<track src="media/captions-en.vtt" kind="captions" srclang="en" label="English" default>
+						<track src="media/descriptions-en.vtt" kind="descriptions" srclang="en" label="English Audio Descriptions">
+						<p>Your browser does not support the video.</p>
+					</video>
+				</div>
+				<aside>
+					<p>Have any photos you'd like us to use? <a href="contact.html">Contact us</a> and we can add it!</p>
+				</aside>
+			</article>
+		</main>
+	</div>
+	
+	<footer class="bigscreen">
+		<p><a href="mailto:anabellajoy09@gmail.com">Contact us!</a></p>
+		<p><a href="https://www.edmonds.edu/">Edmonds College</a></p>
+		<div class="thumbnail-container">
+			<p>
+				<a href="https://instagram.com" target="_blank"><img src="images/instagram.png" class="thumbnail" alt="Instagram"></img></a>
+				<a href="https://tiktok.com" target="_blank"><img src="images/tiktok.png" class="thumbnail" alt="TikTok"></img></a>
+			</p>
+		</div>
+	</footer>
+	<script src="script.js"></script>
+</body>
+
+</html>
